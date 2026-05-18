@@ -1,0 +1,41 @@
+# dependencies
+/node_modules
+
+# environment variables
+.env
+
+# logs
+logs
+*.log
+npm-debug.log*
+
+# runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# coverage
+coverage/
+
+# cache
+.cache/
+
+# misc
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# temporary files
+tmp/
+temp/
+
+# uploads
+uploads/
+
+# build files
+dist/
+build/

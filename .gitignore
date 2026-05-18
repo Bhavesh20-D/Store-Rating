@@ -1,0 +1,33 @@
+# dependencies
+**/node_modules
+
+# environment files
+**/.env
+
+# build folders
+frontend/build
+backend/build
+dist/
+
+# logs
+*.log
+npm-debug.log*
+
+# cache
+.cache/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# uploads
+backend/uploads/
+
+# temporary files
+tmp/
+temp/
